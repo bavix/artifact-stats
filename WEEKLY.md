@@ -2,6 +2,21 @@
 
 Automated weekly digest for GitHub and Docker Hub metrics.
 
+## Week 2026-W50 (ending 2026-12-13, UTC)
+
+### Docker Hub
+- bavix/gripmock: pull_count +23,748 (+3.95%) to 624,817; star_count +0 (+0.00%) to 1.
+- tkpd/gripmock: pull_count +19,196 (+0.94%) to 2,060,901; star_count +0 (+0.00%) to 2.
+
+### GitHub
+- bavix/gripmock: stars +0 (+0.00%) to 78; forks +0 (+0.00%) to 12.
+- tokopedia/gripmock: stars +0 (+0.00%) to 747; forks +0 (+0.00%) to 169.
+
+### Highlights
+- Biggest absolute increase: bavix/gripmock Docker Hub pull_count (+23,748).
+- Highest relative growth: bavix/gripmock Docker Hub pull_count (+3.95%).
+- No declines detected across tracked metrics.
+
 ## Week 2026-W49 (ending 2026-12-06, UTC)
 
 ### Docker Hub
